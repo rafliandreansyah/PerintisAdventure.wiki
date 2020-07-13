@@ -1,2 +1,2 @@
 Welcome to the PerintisAdventure wiki!
-![Login image](https://gyazo.com/f26f7853686d84e4cf31bdded8c707e6)
+![](https://gyazo.com/00de55ae19c4c75f94f514f5da74ce23)
